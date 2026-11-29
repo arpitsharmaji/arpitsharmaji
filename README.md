@@ -66,72 +66,210 @@ That curiosity is currently driving my biggest project:
 > **Neuronix** — an educational deep learning library where every component is implemented from scratch, from automatic differentiation and neural networks to Transformers and eventually a Mini LLM.
 
 ---
+<!-- ============================================ -->
+<!--              GIMBLE PROJECT                  -->
+<!-- ============================================ -->
+<h2 align="center">🚀 Gimble — Companion Hiring & Earning Platform</h2>
+<p align="center">
+  <strong>Building Connections. Creating Experiences. Empowering People.</strong>
+</p>
+<p align="center">
+  A technology-driven marketplace connecting people with companions for real-world social activities in public spaces.
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white">
+  <img src="https://img.shields.io/badge/Flutter-Cross_Platform-02569B?style=for-the-badge&logo=flutter&logoColor=white">
+  <img src="https://img.shields.io/badge/PostgreSQL-Database-4169E1?style=for-the-badge&logo=postgresql&logoColor=white">
+  <img src="https://img.shields.io/badge/Cloudflare-R2-F38020?style=for-the-badge&logo=cloudflare&logoColor=white">
+  <img src="https://img.shields.io/badge/Deployment-Render-46E3B7?style=for-the-badge&logo=render&logoColor=black">
+</p>
 
-# 🚀 What I'm Currently Building
+💡 About the Project
 
-## 🧠 Neuronix
+Gimble is a companion marketplace designed to make social experiences more accessible while creating earning opportunities for individuals.
 
-An educational deep learning library built entirely from scratch.
+Users can discover and hire companions for activities such as:
 
-The goal isn't to compete with existing frameworks.
+* ☕ Coffee meetups
+* 🏋️ Gym sessions
+* 🚶 City visits and outings
+* 🤝 Social activities and experiences
 
-The goal is to understand exactly **why** frameworks like PyTorch work the way they do.
+The platform also allows individuals to register as partners, build profiles, and earn by offering their time and companionship.
 
-Current roadmap:
+⚙️ Key Engineering Highlights
 
-```
-Automatic Differentiation
+* 🏗️ Full-stack marketplace architecture
+* 🔐 Authentication and role-based access control
+* 📱 Cross-platform Flutter application
+* ⚡ RESTful API development with FastAPI
+* 👥 Partner discovery and profile management
+* 📅 Booking and membership workflows
+* ☁️ Cloud-based image and media storage
+* 💳 Payment integration architecture
+* 🛡️ User reporting, safety and moderation workflows
+* 🚀 Backend deployment and database management
 
-        │
+🏛️ Architecture
 
-        ▼
+             GIMBLE ECOSYSTEM
+                    │
+          ┌─────────┴─────────┐
+          │                  │
+      Flutter App        Admin Panel
+          │                  │
+          └─────────┬────────┘
+                    │
+               FastAPI
+                    │
+          ┌─────────┼─────────┐
+          │         │         │
+       Auth     Business   Booking
+       APIs      Logic     APIs
+          │         │         │
+          └─────────┼─────────┘
+                    │
+              PostgreSQL
+                    │
+             Cloudflare R2
+                    │
+              Media Storage
 
-Neural Networks
+🧰 Technology Stack
 
-        │
+Layer	Technologies
+Mobile	Flutter, Dart
+Backend	Python, FastAPI
+Database	PostgreSQL
+Storage	Cloudflare R2
+Infrastructure	Docker, Render
+Integrations	Payment APIs, REST APIs
 
-        ▼
+<p align="center">
+  <strong>Building real products with scalable backend engineering.</strong>
+</p>
 
-CNN
+⸻
 
-        │
+<!-- ============================================ -->
+<!--              GYMRUSH PROJECT                -->
+<!-- ============================================ -->
+<h2 align="center">🎮 GymRush — Motion-Controlled Gaming</h2>
+<p align="center">
+  <strong>Your Body Is The Controller.</strong>
+</p>
+<p align="center">
+  Transforming physical movements into interactive gaming experiences using real-time computer vision and human pose estimation.
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Computer_Vision-MediaPipe-4285F4?style=for-the-badge&logo=google&logoColor=white">
+  <img src="https://img.shields.io/badge/Platform-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white">
+  <img src="https://img.shields.io/badge/Camera-CameraX-FF6F00?style=for-the-badge">
+  <img src="https://img.shields.io/badge/AI-On_Device_Inference-8A2BE2?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Language-Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white">
+</p>
 
-        ▼
+💡 About the Project
 
-RNN
+GymRush explores the intersection of Artificial Intelligence, Computer Vision, Fitness, and Interactive Gaming.
 
-        │
+The idea is simple:
 
-        ▼
+Instead of controlling games using a touchscreen or keyboard, users control gameplay through their physical body movements.
 
-LSTM
+Using a smartphone camera, GymRush detects human body landmarks and translates recognized movements into gaming actions.
 
-        │
+Imagine playing a Subway Surfers-style game by actually running, jumping, crouching, and moving sideways.
 
-        ▼
+🧠 Core Capabilities
 
-Attention
+* 🏃 Running movement detection
+* 🦘 Jump gesture recognition
+* 🏋️ Squat and crouch detection
+* ⬅️ Left movement recognition
+* ➡️ Right movement recognition
+* 📷 Real-time camera-based tracking
+* 🧍 Human pose landmark extraction
+* ⚡ On-device inference without cloud dependency
+* 🎮 Motion-to-game control mapping
 
-        │
+⚙️ Engineering Challenges
 
-        ▼
+The interesting engineering problem isn’t simply detecting a human body.
 
-Transformer
+It’s converting camera frames into responsive game controls with minimal latency.
 
-        │
+Areas of engineering exploration:
 
-        ▼
+* Real-time camera frame processing
+* MediaPipe Pose Landmarker Lite
+* Android CameraX integration
+* Human landmark coordinate processing
+* Gesture classification
+* Movement detection and threshold tuning
+* On-device machine learning inference
+* Latency and performance optimization
 
-GPT
+🏛️ System Architecture
 
-        │
+           GYMRUSH PIPELINE
+                  │
+                  ▼
+             Smartphone
+                Camera
+                  │
+                  ▼
+              CameraX
+                  │
+                  ▼
+        MediaPipe Pose Landmarker
+                  │
+                  ▼
+          Body Landmark Extraction
+                  │
+                  ▼
+           Gesture Recognition
+                  │
+        ┌─────────┼─────────┐
+        │         │         │
+      Jump      Squat     Movement
+        │         │         │
+        └─────────┼─────────┘
+                  │
+                  ▼
+           Game Action Mapping
+                  │
+                  ▼
+        Motion-Controlled Gameplay
 
-        ▼
+🧰 Technology Stack
 
-Mini LLM
-```
+Layer	Technologies
+Platform	Android
+Language	Kotlin
+Camera	CameraX
+Computer Vision	MediaPipe
+AI Model	Pose Landmarker Lite
+Processing	On-device inference
+Integration	Motion-to-game controls
 
-Every mathematical operation, optimization algorithm, and neural architecture is implemented without relying on high-level deep learning libraries.
+<p align="center">
+  <strong>Turning physical movement into digital interaction.</strong>
+</p>
+
+⸻
+
+<!-- ============================================ -->
+<!--              CLOSING SECTION                 -->
+<!-- ============================================ -->
+<h3 align="center">⚡ Engineering Beyond the Code</h3>
+<p align="center">
+  I enjoy building products that combine software engineering with emerging technologies.
+  <br>
+  From intelligent document systems to real-time computer vision and full-stack products,
+  <br>
+  my focus is always on solving meaningful engineering problems.
+</p>
 
 ---
 
